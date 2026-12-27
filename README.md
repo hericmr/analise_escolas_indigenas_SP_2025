@@ -1,4 +1,4 @@
-# Documentação Metodológica: Visualizações Gráficas
+# Escolas indígenas de São Paulo: análise de dados (2025)
 
 Este documento detalha a metodologia, fontes de dados e processamento utilizado para a geração das visualizações gráficas sobre as Escolas Estaduais Indígenas de São Paulo (SEDUC 2025).
 
